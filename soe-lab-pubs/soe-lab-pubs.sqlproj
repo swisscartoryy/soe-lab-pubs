@@ -7,4 +7,7 @@
     <ModelCollation>1033, CI</ModelCollation>
     <ProjectGuid>{CAB7112E-71A4-4089-90CA-62B89EC086E8}</ProjectGuid>
   </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="assets\" />
+  </ItemGroup>
 </Project>
